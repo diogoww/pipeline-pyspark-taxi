@@ -1,0 +1,2 @@
+pyspark==4.3.0
+pytest>=8,<10

@@ -1,0 +1,12 @@
+# Dados e saídas não vão para o Git: são grandes e podem ser gerados de novo
+dados/
+
+# Ambiente Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Arquivos locais do Spark
+spark-warehouse/
+metastore_db/
+derby.log
